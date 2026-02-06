@@ -1,0 +1,25 @@
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin button-style {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background: $secondary-color;
+    color: white;
+}
+
+@mixin responsive-tablet {
+    @media (max-width: 1024px) {
+        @content;
+    }
+}
+
+@mixin responsive-mobile {
+    @media (max-width: 768px) {
+        @content;
+    }
+}

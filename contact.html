@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - FitZone</title>
+
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="nav">
+        <h1 class="logo">FitZone</h1>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle" aria-label="Open Menu">
+            ☰
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p>Have questions? Send us a message and we’ll get back to you soon.</p>
+
+        <form id="contactForm" novalidate>
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input 
+                    type="text" 
+                    id="name" 
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea 
+                    id="message" 
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+
+            <!-- Validation Message -->
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 FitZone Gym</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/form-validation.js"></script>
+
+</body>
+</html>
